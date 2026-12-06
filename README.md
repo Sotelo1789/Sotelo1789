@@ -16,9 +16,19 @@ Our four-person team trained a next-word model with a 10-token context window. W
 
 I compared original measurements, PCA, and an autoencoder on 13,543 unique samples. A classifier using 10 principal components reached 94.22% mean test macro F1, compared with 93.58% using all 16 original features. The repository includes the selection procedure and per-class results.
 
-## More experiments
+## More from Pattern Recognition and Intro to AI
 
-- [Local embedding comparison](https://github.com/Sotelo1789/gguf-embedding-comparison) — inspect the pairwise distances two GGUF embedding models assign to the same five answers.
-- [Machine learning labs](https://github.com/Sotelo1789/machine-learning-labs) — explore synthetic triage, irrigation forecasting, text representations, and a tabular classifier comparison.
+| Project | Question |
+|---|---|
+| [Rotated handwritten digits](https://github.com/Sotelo1789/machine-learning-labs/tree/main/rotated-digits) | How much accuracy can a 580-parameter adapter recover after a 15° rotation? |
+| [Trade graph embeddings](https://github.com/Sotelo1789/machine-learning-labs/tree/main/trade-graph) | Which countries’ embeddings change when one fictional economy’s inputs change? |
+| [Embedding comparison](https://github.com/Sotelo1789/gguf-embedding-comparison) | Do two local embedding models agree on which answers are closest? |
+| [Intro to AI classifier comparison](https://github.com/Sotelo1789/machine-learning-labs/tree/main/classifier-comparison) | Can the more accurate model still miss more positive cases? |
+| [Supervised learning labs](https://github.com/Sotelo1789/machine-learning-labs) | How do feature representations change triage classification and irrigation forecasts? |
 
-My team projects also include adapting a digit classifier to rotated handwriting and reconstructing a small graph from learned node embeddings. In the handwriting experiment, training 580 adapter parameters achieved 92.38% accuracy on rotated digits. Updating all 4,810 base parameters reached 95.33% in the same run.
+## Puzzles and software
+
+- [CyFR · Corgear 303](https://github.com/Sotelo1789/cyfr-puzzles) — three puzzles I designed for CompSAt’s capture-the-flag event. Explore a fictional terminal, a recovered drive, and a damaged transmission.
+- [MongoDB case studies](https://github.com/Sotelo1789/mongodb-case-studies) — follow a food order through checkout or a match result into a season leaderboard.
+- [Business bidding platform](https://github.com/Sotelo1789/CSCI-42-project) — a Django coursework project for purchase requests and marketplace bids.
+- [MagisAir](https://github.com/Sotelo1789/MagisAir) — an earlier group project modeling airline routes, bookings, and crew assignments in Django.

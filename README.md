@@ -1,34 +1,34 @@
 # Mason Sotelo
 
-I study computer science at Ateneo de Manila University. My work in machine learning focuses on how to evaluate a model once it produces a plausible answer.
+Computer science at Ateneo de Manila University. I build machine learning experiments and evaluate how models behave in practice.
 
-## Selected projects
+## Featured AI project: Caladrius
 
-### [Project Caladrius](caladrius.md) · Virtual patients for medical education
+### [Virtual patients for medical education](caladrius.md)
 
-For my undergraduate thesis, I co-developed a study of how virtual patients respond during simulated interviews. I ran the two basic-prompt batches in a four-configuration comparison of prompt design and case retrieval. Across 200 interviews and 6,000 replies, our revised Talkative prompt brought mean reply length from 205 words to 36. On repeated closing questions, Talkative still averaged 22 words more than Neutral. Reply length gave us one measurable difference between personas. Perceived realism is a separate question.
+For my undergraduate thesis, I co-developed a study of how virtual patients respond during simulated medical interviews. I ran both basic-prompt batches in a four-configuration comparison of prompt design and case retrieval.
 
-### [Literature Generator](https://github.com/Sotelo1789/literature-generator) · PyTorch and NLP
+| Simulated interviews | Patient replies | Mean words per Talkative reply after a prompt revision |
+| :--- | :--- | :--- |
+| 200 | 6,000 | 205 → 36 |
 
-Our four-person team trained a next-word model with a 10-token context window. We compared five decoding settings and traced how sampling changed repetition and coherence. The notebook walks through corpus preparation, attention, training, and generation.
+Talkative still averaged 22 more words than Neutral on repeated closing questions. [Read the study design, results, and limitations →](caladrius.md)
 
-### [Dry Bean Classification](https://github.com/Sotelo1789/dry-bean-classification) · Representation learning
+## Selected machine learning projects
 
-I compared original measurements, PCA, and an autoencoder on 13,543 unique samples. A classifier using 10 principal components reached 94.22% mean test macro F1, compared with 93.58% using all 16 original features. The repository includes the selection procedure and per-class results.
+| Project | What to look for |
+| :--- | :--- |
+| [Literature Generator](https://github.com/Sotelo1789/literature-generator) | PyTorch next-word model built by a four-person team. Compare five decoding settings and how sampling affects repetition. |
+| [Dry Bean Classification](https://github.com/Sotelo1789/dry-bean-classification) | Compare raw features, PCA, and an autoencoder. A classifier with 10 principal components reached 94.22% mean test macro F1. |
+| [Local Embedding Comparison](https://github.com/Sotelo1789/gguf-embedding-comparison) | See how two local embedding models rank answer similarity. Includes scripts and measurements. |
+| [Intro to AI Classifier Comparison](https://github.com/Sotelo1789/machine-learning-labs/tree/main/classifier-comparison) | Compare accuracy and the cost of missing positive cases. |
 
-## More from Pattern Recognition and Intro to AI
+## More projects
 
-| Project | Question |
-|---|---|
-| [Rotated handwritten digits](https://github.com/Sotelo1789/machine-learning-labs/tree/main/rotated-digits) | How much accuracy can a 580-parameter adapter recover after a 15° rotation? |
-| [Trade graph embeddings](https://github.com/Sotelo1789/machine-learning-labs/tree/main/trade-graph) | Which countries’ embeddings change when one fictional economy’s inputs change? |
-| [Embedding comparison](https://github.com/Sotelo1789/gguf-embedding-comparison) | Do two local embedding models agree on which answers are closest? |
-| [Intro to AI classifier comparison](https://github.com/Sotelo1789/machine-learning-labs/tree/main/classifier-comparison) | Can the more accurate model still miss more positive cases? |
-| [Supervised learning labs](https://github.com/Sotelo1789/machine-learning-labs) | How do feature representations change triage classification and irrigation forecasts? |
-
-## Puzzles and software
-
-- [CyFR · Corgear 303](https://github.com/Sotelo1789/cyfr-puzzles) — three puzzles I designed for CompSAt’s capture-the-flag event. Explore a fictional terminal, a recovered drive, and a damaged transmission.
-- [MongoDB case studies](https://github.com/Sotelo1789/mongodb-case-studies) — follow a food order through checkout or a match result into a season leaderboard.
-- [Business bidding platform](https://github.com/Sotelo1789/CSCI-42-project) — a Django coursework project for purchase requests and marketplace bids.
-- [MagisAir](https://github.com/Sotelo1789/MagisAir) — an earlier group project modeling airline routes, bookings, and crew assignments in Django.
+- [Rotated handwritten digits](https://github.com/Sotelo1789/machine-learning-labs/tree/main/rotated-digits) — a 580-parameter adapter for digits rotated by 15°.
+- [Trade graph embeddings](https://github.com/Sotelo1789/machine-learning-labs/tree/main/trade-graph) — an experiment on how simulated changes to one economy affect country embeddings.
+- [Supervised learning labs](https://github.com/Sotelo1789/machine-learning-labs) — feature representations for triage classification and irrigation forecasts.
+- [CyFR · Corgear 303](https://github.com/Sotelo1789/cyfr-puzzles) — three puzzles I designed for CompSAt’s capture-the-flag event.
+- [MongoDB case studies](https://github.com/Sotelo1789/mongodb-case-studies) — a food checkout and a season leaderboard.
+- [Business bidding platform](https://github.com/Sotelo1789/CSCI-42-project) — a Django marketplace for purchase requests and bids.
+- [MagisAir](https://github.com/Sotelo1789/MagisAir) — a group project modeling airline routes, bookings, and crew assignments in Django.

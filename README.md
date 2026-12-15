@@ -12,6 +12,9 @@ I compared how patients responded when the model received the entire case histor
 
 ## Projects
 
+**[SpoilerShield](https://github.com/Sotelo1789/spoiler-shield)** · Personal project · TypeScript & React<br>
+I built a Chrome extension to avoid spoilers on Reddit, X, and YouTube. It checks posts against custom topics in the browser and lets you reveal hidden posts one at a time.
+
 **[Literature Generator](https://github.com/Sotelo1789/literature-generator)** · PyTorch<br>
 We trained a language model on 1.14 million words and compared how five sampling strategies affected repetition and coherence.
 

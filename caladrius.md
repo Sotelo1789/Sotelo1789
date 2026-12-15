@@ -1,17 +1,20 @@
-# Project Caladrius
+# Caladrius
 
-**Undergraduate thesis in progress · Virtual patient simulation**
+*Undergraduate thesis in progress · Ateneo de Manila University*
 
-A medical student interviews a simulated patient. The patient needs to communicate the case while sustaining a recognizable conversational style. Our Talkative persona initially averaged about 205 words per reply, which made a simulated exchange hard to conduct.
+Caladrius lets medical students practice interviewing a virtual patient. Two patients with the same case history might tell their stories differently. One might volunteer details, while another waits for a follow-up question. We’re studying whether a language model can maintain those differences throughout an interview.
 
-## How we evaluated the change
+## Study design
 
-We crossed two prompt designs (basic and structured) with two ways of supplying the case (full context and retrieval). I ran the basic-prompt batches for both context settings. Fixed questions and separate interview histories let us compare how the personas behaved as conversations progressed.
+We compared two prompt designs, basic and structured. For each design, we tested two ways to supply the patient’s history.
 
-The same-model follow-up covered 200 simulated interviews and 6,000 replies. After the prompt revision, Talkative averaged 36 words per reply, about 83% shorter. It still averaged about 22 words more than Neutral on the repeated closing questions.
+- **Full context** gives the model the entire case at the start of the interview.
+- **Retrieval** supplies relevant parts of the case as the interviewer asks questions.
 
-## What the result supports
+I ran both versions of the basic prompt. We used the same questions across interviews and kept each conversation’s history separate. Repeating questions near the end let us compare how the patients answered after different conversations.
 
-Length is directly measurable. A shorter reply can still sound talkative relative to another persona, but the word count alone cannot establish whether the interaction feels realistic. Our estimated tone difference on routine questions was inconclusive. A blinded human review of paired conversations would address that question more directly.
+## Evaluating conversational style
 
-[Back to selected projects](README.md)
+Our analysis of tone on routine questions was inconclusive. A next step would be to ask reviewers to read pairs of unlabeled transcripts and identify each patient’s conversational style.
+
+[Back to Mason’s profile](https://github.com/Sotelo1789)

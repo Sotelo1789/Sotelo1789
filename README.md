@@ -2,8 +2,6 @@
 
 Computer Science · Ateneo de Manila University · [LinkedIn](https://www.linkedin.com/in/mason-sotelo/)
 
-I build web applications with Django and Laravel. My research focuses on how language models behave in conversation.
-
 ## Caladrius
 
 Caladrius gives medical students a virtual patient to interview. For my undergraduate thesis, I’m studying whether the patient maintains a distinct conversational style as the interview progresses.
